@@ -4,9 +4,9 @@
 
 # Nicolly Costa
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B6CFF&center=true&vCenter=true&width=520&lines=Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Prospec%C3%A7%C3%A3o+ativa+B2B;Pessoas+certas+no+lugar+certo.)](https://ncollycosta.github.io/)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B6CFF&center=true&vCenter=true&width=520&lines=Tech+Recruiter;Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Prospec%C3%A7%C3%A3o+ativa+B2B;Pessoas+certas+no+lugar+certo.)](https://ncollycosta.github.io/)
 
-<sub>recrutadora &nbsp;·&nbsp; graduanda em gestão de rh &nbsp;·&nbsp; brasil, remoto</sub>
+<sub>tech recruiter &nbsp;·&nbsp; graduanda em gestão de rh &nbsp;·&nbsp; brasil, remoto</sub>
 
 </div>
 
@@ -19,11 +19,11 @@
 
 ### ◇ 00 · quem sou
 
-Eu encontro, converso e organizo. Atuo com **recrutamento e seleção**, **hunting** e **prospecção ativa B2B**, com foco na captação de **Representantes Comerciais**. Gosto de processo bem amarrado: do primeiro contato ao agendamento com o cliente, cada etapa registrada e cada candidato com retorno.
+Eu encontro, converso e organizo. Sou **tech recruiter** e atuo com **recrutamento e seleção**, **hunting** e **prospecção ativa B2B**, com foco na captação de **Representantes Comerciais**. Gosto de processo bem amarrado: do primeiro contato ao agendamento com o cliente, cada etapa registrada e cada candidato com retorno.
 
 ```yaml
 nome:      Nicolly Costa
-classe:    Recrutadora
+classe:    Tech Recruiter
 foco:      Representantes Comerciais
 modo:      remoto
 formação:  Gestão de Recursos Humanos  # em andamento
