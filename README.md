@@ -1,22 +1,72 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Nicolly Costa — Recrutamento e Seleção">
-</p>
+<div align="center">
 
-<p align="center">
-  Recrutadora e graduanda em Gestão de Recursos Humanos. Atuo com recrutamento e seleção, hunting e prospecção ativa B2B, com foco na captação de Representantes Comerciais e em processos organizados, do primeiro contato ao agendamento com o cliente.
-</p>
+<sub>P E R F I L &nbsp; P R O F I S S I O N A L</sub>
 
-<p align="center">
-  <img src="assets/skills.svg" width="49%" alt="Skill tracker: hunting e sourcing, triagem de currículos, entrevistas, prospecção ativa B2B, processos organizados">
-  <img src="assets/quests.svg" width="49%" alt="Formação e certificações: Gestão de RH (em andamento), Power BI (em estudo), R&S por Competências (Sólides), Gestão de Pessoas (Sebrae), Clima e Engajamento (Gupy)">
-</p>
+# Nicolly Costa
 
-<p align="center">
-  <img src="assets/inventario.svg" width="100%" alt="Ferramentas: LinkedIn, WhatsApp Business, Excel, Google Planilhas, Google Drive, PowerPoint, Power BI (em estudo)">
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B6CFF&center=true&vCenter=true&width=520&lines=Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Prospec%C3%A7%C3%A3o+ativa+B2B;Pessoas+certas+no+lugar+certo.)](https://ncollycosta.github.io/)
 
-<p align="center">
-  <a href="https://ncollycosta.github.io/"><img src="https://img.shields.io/badge/Portfólio-ncollycosta.github.io-6E5FD3?style=for-the-badge&labelColor=1A1530" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/ncollycosta/"><img src="https://img.shields.io/badge/LinkedIn-ncollycosta-6E5FD3?style=for-the-badge&logo=linkedin&logoColor=D9D2FF&labelColor=1A1530" alt="LinkedIn"></a>
-  <a href="mailto:nyprojetos@gmail.com"><img src="https://img.shields.io/badge/E--mail-nyprojetos@gmail.com-6E5FD3?style=for-the-badge&logo=gmail&logoColor=D9D2FF&labelColor=1A1530" alt="E-mail"></a>
-</p>
+<sub>recrutadora &nbsp;·&nbsp; graduanda em gestão de rh &nbsp;·&nbsp; brasil, remoto</sub>
+
+</div>
+
+<br>
+
+> [!IMPORTANT]
+> **Status:** aberta a oportunidades em Recrutamento e Seleção, 100% remoto.
+
+<br>
+
+### ◇ 00 · quem sou
+
+Eu encontro, converso e organizo. Atuo com **recrutamento e seleção**, **hunting** e **prospecção ativa B2B**, com foco na captação de **Representantes Comerciais**. Gosto de processo bem amarrado: do primeiro contato ao agendamento com o cliente, cada etapa registrada e cada candidato com retorno.
+
+```yaml
+nome:      Nicolly Costa
+classe:    Recrutadora
+foco:      Representantes Comerciais
+modo:      remoto
+formação:  Gestão de Recursos Humanos  # em andamento
+```
+
+<br>
+
+### ◇ 01 · skill tracker
+
+| | habilidade | na prática |
+|:--:|:--|:--|
+| `▸` | **Hunting e sourcing** | busca ativa de perfis no LinkedIn |
+| `▸` | **Triagem de currículos** | leitura por requisitos da vaga |
+| `▸` | **Entrevistas** | conversa inicial e qualificação |
+| `▸` | **Prospecção ativa B2B** | captação de Representantes Comerciais |
+| `▸` | **Processos organizados** | do primeiro contato ao agendamento |
+
+<br>
+
+### ◇ 02 · quest log
+
+- [ ] **Gestão de Recursos Humanos** — graduação · Faculdade GRAN <sub>`em andamento`</sub>
+- [ ] **Power BI** — curso <sub>`em estudo`</sub>
+- [x] **Recrutamento e Seleção por Competências** — Escola de Pessoas · Sólides
+- [x] **Gestão de Pessoas** — Sebrae
+- [x] **Clima e Engajamento** — Gupy Educação Corporativa
+
+<br>
+
+### ◇ 03 · inventário
+
+<kbd>LinkedIn</kbd> <kbd>WhatsApp Business</kbd> <kbd>Excel</kbd> <kbd>Google Planilhas</kbd> <kbd>Google Drive</kbd> <kbd>PowerPoint</kbd> <kbd>Power BI · em estudo</kbd>
+
+<br>
+
+### ◇ 04 · onde me encontrar
+
+**↳** portfólio &nbsp;→&nbsp; [ncollycosta.github.io](https://ncollycosta.github.io/)<br>
+**↳** linkedin &nbsp;→&nbsp; [in/ncollycosta](https://www.linkedin.com/in/ncollycosta/)<br>
+**↳** e-mail &nbsp;→&nbsp; [nyprojetos@gmail.com](mailto:nyprojetos@gmail.com)
+
+<br>
+
+<div align="center">
+<sub>— &nbsp; conectar a pessoa certa à oportunidade certa &nbsp; —</sub>
+</div>
