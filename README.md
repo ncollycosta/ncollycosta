@@ -63,7 +63,7 @@ formação:  Gestão de Recursos Humanos  # em andamento
 
 **↳** portfólio &nbsp;→&nbsp; [ncollycosta.github.io](https://ncollycosta.github.io/)<br>
 **↳** linkedin &nbsp;→&nbsp; [in/ncollycosta](https://www.linkedin.com/in/ncollycosta/)<br>
-**↳** e-mail &nbsp;→&nbsp; [nyprojetos@gmail.com](mailto:nyprojetos@gmail.com)
+**↳** e-mail &nbsp;→&nbsp; [nicollycosta.rh@gmail.com](mailto:nicollycosta.rh@gmail.com)
 
 <br>
 
