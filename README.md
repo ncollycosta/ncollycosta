@@ -1,76 +1,49 @@
 <div align="center">
 
-<img src="assets/header-rhf.svg" alt="Nicolly Costa · Recrutamento e Seleção" width="100%">
+<sub>P E R F I L &nbsp; P R O F I S S I O N A L</sub>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=18&duration=2800&pause=900&color=E8601C&center=true&vCenter=true&width=560&lines=Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Headhunter+na+RHF+Talentos;Aberta+a+novas+oportunidades+em+R%26S)](https://ncollycosta.github.io/)
+# Nicolly Costa
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fncollycosta-0B3B5B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ncollycosta/)
-[![Facebook](https://img.shields.io/badge/Facebook-Nicolly%20Costa-0B3B5B?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597166907959)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-ncollycosta.github.io-0B3B5B?style=flat-square&logo=googlechrome&logoColor=white)](https://ncollycosta.github.io/)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B6CFF&center=true&vCenter=true&width=520&lines=Tech+Recruiter;Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Prospec%C3%A7%C3%A3o+ativa+B2B;Pessoas+certas+no+lugar+certo.)](https://ncollycosta.github.io/)
 
-| contratação direta · com Nicolly | assuntos RHF Talentos |
-|:--:|:--:|
-| [![E-mail](https://img.shields.io/badge/E--mail-nicollycosta.rh%40gmail.com-E8601C?style=flat-square&logo=gmail&logoColor=white)](mailto:nicollycosta.rh@gmail.com) | [![E-mail](https://img.shields.io/badge/E--mail-nicollycosta.rhf%40gmail.com-E8601C?style=flat-square&logo=gmail&logoColor=white)](mailto:nicollycosta.rhf@gmail.com) |
-| [![WhatsApp](https://img.shields.io/badge/WhatsApp-(71)%2099240--7987-E8601C?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5571992407987) | [![WhatsApp](https://img.shields.io/badge/WhatsApp-(71)%2099403--5394-E8601C?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5571994035394) |
-
-<sub>recrutamento e seleção &nbsp;·&nbsp; graduanda em gestão de rh &nbsp;·&nbsp; salvador, ba · remoto</sub>
+<sub>tech recruiter &nbsp;·&nbsp; graduanda em gestão de rh &nbsp;·&nbsp; brasil, remoto</sub>
 
 </div>
 
 <br>
 
 > [!IMPORTANT]
-> **Aberta a novas oportunidades** em Recrutamento e Seleção: estágios, projetos freelance e posições em R&S, inclusive remotas e internacionais.
+> **Status:** aberta a oportunidades em Recrutamento e Seleção, 100% remoto.
 
 <br>
 
-### ▸ Quem sou
+### ◇ 00 · quem sou
 
-Sou profissional de **Recursos Humanos** com foco em **Recrutamento e Seleção**, baseada em Salvador (BA) e graduanda em Gestão de Recursos Humanos. Atuo na ponta da atração de talentos: mapeio perfis, faço a abordagem ativa, conduzo a triagem e entrego candidatos alinhados ao que a vaga realmente pede. Acredito que um bom processo seletivo une uma visão humanizada a uma operação eficiente, com registro de cada etapa.
-
-Hoje sou **Headhunter na RHF Talentos – Unidade Curitiba**, com foco em vagas de Call Center, e também atuo como **recrutadora autônoma** em projetos de R&S.
+Eu encontro, converso e organizo. Sou **tech recruiter** e atuo com **recrutamento e seleção**, **hunting** e **prospecção ativa B2B**, com foco na captação de **Representantes Comerciais**. Gosto de processo bem amarrado: do primeiro contato ao agendamento com o cliente, cada etapa registrada e cada candidato com retorno.
 
 ```yaml
 nome:      Nicolly Costa
-área:      Recrutamento e Seleção
-atual:     Headhunter · RHF Talentos  |  Recrutadora autônoma · A&L RH
+classe:    Tech Recruiter
+foco:      Representantes Comerciais
 modo:      remoto
 formação:  Gestão de Recursos Humanos  # em andamento
 ```
 
 <br>
 
-### ▸ Objetivos de carreira
+### ◇ 01 · skill tracker
 
-| | objetivo | o que significa |
+| | habilidade | na prática |
 |:--:|:--|:--|
-| 📈 | **Crescer em Recrutamento e Seleção** | consolidar experiência em processos completos, do alinhamento de perfil ao fechamento da vaga |
-| 📊 | **Atuação estratégica** | usar indicadores e ferramentas de análise para contratações mais rápidas e assertivas |
-| 🌎 | **Novas oportunidades** | estágios, projetos freelance e posições em R&S, inclusive remotas e internacionais |
+| `▸` | **Hunting e sourcing** | busca ativa de perfis no LinkedIn |
+| `▸` | **Triagem de currículos** | leitura por requisitos da vaga |
+| `▸` | **Entrevistas** | conversa inicial e qualificação |
+| `▸` | **Prospecção ativa B2B** | captação de Representantes Comerciais |
+| `▸` | **Processos organizados** | do primeiro contato ao agendamento |
 
 <br>
 
-### ▸ O que eu faço
-
-| | competência | na prática |
-|:--:|:--|:--|
-| 🔎 | **Hunting e sourcing** | busca ativa de perfis em redes profissionais e bases públicas |
-| 📄 | **Triagem de currículos** | leitura por requisitos da vaga e checagem de dados |
-| 💬 | **Entrevistas** | conversa inicial e qualificação do candidato |
-| 🤝 | **Abordagem ativa** | contato personalizado e agendamento com o cliente |
-| 📋 | **Funil organizado** | status, histórico e próximos passos em planilha |
-
-<br>
-
-### ▸ Experiência
-
-- **Headhunter** · RHF Talentos – Unidade Curitiba <sub>`dez/2026 – atual` · PJ · remoto</sub>
-- **Recrutadora autônoma** · A&L Consultoria e Soluções de RH <sub>`nov/2026 – atual` · remoto</sub>
-- **Freelancer de Recrutamento** <sub>`2026` · remoto</sub>
-
-<br>
-
-### ▸ Formação e certificações
+### ◇ 02 · quest log
 
 - [ ] **Gestão de Recursos Humanos** — graduação · Faculdade GRAN <sub>`em andamento`</sub>
 - [ ] **Power BI** — curso <sub>`em estudo`</sub>
@@ -80,9 +53,17 @@ formação:  Gestão de Recursos Humanos  # em andamento
 
 <br>
 
-### ▸ Ferramentas
+### ◇ 03 · inventário
 
 <kbd>LinkedIn</kbd> <kbd>WhatsApp Business</kbd> <kbd>Excel</kbd> <kbd>Google Planilhas</kbd> <kbd>Google Drive</kbd> <kbd>PowerPoint</kbd> <kbd>Power BI · em estudo</kbd>
+
+<br>
+
+### ◇ 04 · onde me encontrar
+
+**↳** portfólio &nbsp;→&nbsp; [ncollycosta.github.io](https://ncollycosta.github.io/)<br>
+**↳** linkedin &nbsp;→&nbsp; [in/ncollycosta](https://www.linkedin.com/in/ncollycosta/)<br>
+**↳** e-mail &nbsp;→&nbsp; [nicollycosta.rh@gmail.com](mailto:nicollycosta.rh@gmail.com)
 
 <br>
 
