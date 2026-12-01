@@ -5,9 +5,13 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=18&duration=2800&pause=900&color=E8601C&center=true&vCenter=true&width=560&lines=Recrutamento+e+Sele%C3%A7%C3%A3o;Hunting+%C2%B7+Triagem+%C2%B7+Entrevistas;Headhunter+na+RHF+Talentos;Aberta+a+novas+oportunidades+em+R%26S)](https://ncollycosta.github.io/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fncollycosta-0B3B5B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ncollycosta/)
-[![E-mail](https://img.shields.io/badge/E--mail-nicollycosta.rhf%40gmail.com-E8601C?style=flat-square&logo=gmail&logoColor=white)](mailto:nicollycosta.rhf@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-(71)%2099403--5394-0B3B5B?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5571994035394)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-ncollycosta.github.io-E8601C?style=flat-square&logo=googlechrome&logoColor=white)](https://ncollycosta.github.io/)
+[![Facebook](https://img.shields.io/badge/Facebook-Nicolly%20Costa-0B3B5B?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597166907959)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-ncollycosta.github.io-0B3B5B?style=flat-square&logo=googlechrome&logoColor=white)](https://ncollycosta.github.io/)
+
+| contratação direta · com Nicolly | assuntos RHF Talentos |
+|:--:|:--:|
+| [![E-mail](https://img.shields.io/badge/E--mail-nicollycosta.rh%40gmail.com-E8601C?style=flat-square&logo=gmail&logoColor=white)](mailto:nicollycosta.rh@gmail.com) | [![E-mail](https://img.shields.io/badge/E--mail-nicollycosta.rhf%40gmail.com-E8601C?style=flat-square&logo=gmail&logoColor=white)](mailto:nicollycosta.rhf@gmail.com) |
+| [![WhatsApp](https://img.shields.io/badge/WhatsApp-(71)%2099240--7987-E8601C?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5571992407987) | [![WhatsApp](https://img.shields.io/badge/WhatsApp-(71)%2099403--5394-E8601C?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5571994035394) |
 
 <sub>recrutamento e seleção &nbsp;·&nbsp; graduanda em gestão de rh &nbsp;·&nbsp; salvador, ba · remoto</sub>
 
