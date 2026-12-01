@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" font-family="Poppins, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <clipPath id="r"><rect width="840" height="240" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="840" height="240" fill="#0B3B5B"/>
+    <path d="M610 0H840V240H500Z" fill="#124E75"/>
+    <path d="M700 0H840V240H610Z" fill="#165A86"/>
+    <rect y="230" width="840" height="10" fill="#E8601C"/>
+  </g>
+  <text x="48" y="70" fill="#9FC1DA" font-size="13" letter-spacing="3">PERFIL PROFISSIONAL</text>
+  <text x="46" y="122" fill="#FFFFFF" font-size="46" font-weight="700">Nicolly Costa</text>
+  <text x="48" y="156" fill="#E8601C" font-size="18" font-weight="600" letter-spacing="1.5">HEADHUNTER · RHF TALENTOS</text>
+  <rect x="48" y="172" width="64" height="3" rx="1.5" fill="#E8601C"/>
+  <text x="48" y="204" fill="#D6E2EC" font-size="14">Recrutamento e Seleção  ·  Call Center  ·  100% remoto</text>
+</svg>
